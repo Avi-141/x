@@ -17,3 +17,12 @@ cycles of hypothesis, build, observe, learn, repeat.
 
 - Nothing here is documented or supported. Ideas may be abandoned mid-stream.
 - If something turned out to be right, it probably graduated out of this repo.
+
+## Repository structure
+
+- **`harness/`** — Harness engineering: eval harnesses, scaffolds, and the plumbing that lets models and agents be tested, measured, and driven reliably.
+- **`agents/`** — Making autonomous tasks: systems that plan, decide, and carry out multi-step work on their own.
+- **`inference/`** — Optimizing models on GPUs: kernels, quantization, batching, serving, and everything that makes inference faster and cheaper.
+- **`models/`** — LLMs and everything that combines into them: new transformer architectures, training recipes, model ideas.
+- **`general research/`** — General research: notes, findings, references, and open questions that don't fit one of the other folders.
+- **`startup ideas/`** — Potential mind-blowing startup ideas: raw, half-formed, kept here before they're ready for anything.
